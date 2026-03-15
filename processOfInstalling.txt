@@ -1,0 +1,37 @@
+create vite with typescript
+install tailwind
+
+add in tsconfig.json
+{
+  "compilerOptions": {
+    // ... other options
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"] 
+      // If your project structure doesn't use a `src` directory,
+      // use "./*" instead: "@/*": ["./*"]
+    }
+  },
+  // ... other configs like "include"
+}
+
+
+npm install -D @types/node
+
+add in vite.config.ts
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import path from 'path'; // Import the path module
+
+// https://vitejs.dev/config/
+export default defineConfig({
+  plugins: [react()],
+  resolve: {
+    alias: {
+      '@': path.resolve(__dirname, './src'), 
+      // Adjust './src' if your files are in the root directory
+    },
+  },
+});
+
+npx shadcn@latest init 
