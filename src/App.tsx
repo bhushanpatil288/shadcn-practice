@@ -1,6 +1,7 @@
 import Buttons from "./components/examples/Buttons"
 import InputOtp from "./components/examples/InputOtp"
 import SkeletonExample from "./components/examples/SkeletonExample"
+import Search from "./components/examples/Search"
 
 const App = () => {
   return (
@@ -15,6 +16,7 @@ const App = () => {
 
           <SkeletonExample heading={"Skeleton"} />
 
+          <Search heading={"Input"} />
       </div>
     </div>
   )
