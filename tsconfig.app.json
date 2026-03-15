@@ -13,7 +13,7 @@
       "@/*": ["./src/*"] 
       // If your project structure doesn't use a `src` directory,
       // use "./*" instead: "@/*": ["./*"]
-    }
+    },
 
     /* Bundler mode */
     "moduleResolution": "bundler",
