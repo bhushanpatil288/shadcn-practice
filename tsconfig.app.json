@@ -7,13 +7,6 @@
     "module": "ESNext",
     "types": ["vite/client"],
     "skipLibCheck": true,
-     // ... other options
-    "baseUrl": ".",
-    "paths": {
-      "@/*": ["./src/*"] 
-      // If your project structure doesn't use a `src` directory,
-      // use "./*" instead: "@/*": ["./*"]
-    },
 
     /* Bundler mode */
     "moduleResolution": "bundler",
